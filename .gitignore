@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+*.log
+logs
+coverage
+.tmp
+.DS_Store
+.vscode
+.idea
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+docker-compose.override.yml
